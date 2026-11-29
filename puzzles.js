@@ -1325,5 +1325,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was America's first car race?", a: 1895, type: "year", unit: "year",
         fact: "1895, on Thanksgiving Day, in two inches of snow. ❄️" }
     ]
+  },
+  "2026-11-29": {
+    rebus: {
+      tiles: [{ e: "😂" }, { e: "🏒" }],
+      alt: "Rebus: a face with tears of joy, plus a stick",
+      answers: ["joystick", "joysticks"],
+      display: "Joystick",
+      hint: "What you steer old video games with. A happy feeling, plus a stick."
+    },
+    theme: "Video Games",
+    hype: ["Level up!", "High score!", "Player one wins!"],
+    oof: ["Game over.", "Respawn.", "Insert coin to try again."],
+    snippet: "On this day in 1972, Atari released <strong>Pong</strong>, a simple ping pong game that kicked off the video game craze. So today is all about video games.",
+    questions: [
+      { level: "Easy", q: "How many ghosts chase Pac-Man?", a: 4, type: "ratio", unit: "ghosts",
+        fact: "4: Blinky, Pinky, Inky and Clyde. 👻" },
+      { level: "Easy-medium", q: "How many players could play the original Pong at once?", a: 2, type: "ratio", unit: "players",
+        fact: "2, one paddle each. Its only instruction was to avoid missing the ball. 🏓" },
+      { level: "Medium", q: "How many Pokémon were in the very first Pokémon games?", a: 151, type: "ratio", unit: "Pokémon",
+        fact: "151, from Bulbasaur to Mew. Today there are over 1,000. ⚡" },
+      { level: "Medium-hard", q: "How many players drop into one classic Fortnite Battle Royale match?", a: 100, type: "ratio", unit: "players",
+        fact: "100, and the last one standing gets the Victory Royale. 🪂" },
+      { level: "Hard", q: "In what year did Super Mario Bros. come out?", a: 1985, type: "year", unit: "year",
+        fact: "1985. It became one of the best-selling video games ever. 🍄" }
+    ]
   }
 };
