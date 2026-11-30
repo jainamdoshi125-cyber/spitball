@@ -1350,5 +1350,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did Super Mario Bros. come out?", a: 1985, type: "year", unit: "year",
         fact: "1985. It became one of the best-selling video games ever. 🍄" }
     ]
+  },
+  "2026-11-30": {
+    rebus: {
+      tiles: [{ e: "💧" }, { e: "🍂" }],
+      alt: "Rebus: a water drop, plus falling autumn leaves",
+      answers: ["waterfall", "waterfalls"],
+      display: "Waterfall",
+      hint: "Where a river drops off a cliff. Something you drink, plus the season of falling leaves."
+    },
+    theme: "Rivers",
+    hype: ["Smooth sailing!", "Right on course!", "Full steam ahead!"],
+    oof: ["Up the creek.", "Ran aground.", "Washed downstream."],
+    snippet: "On this day in 1835, <strong>Mark Twain</strong> was born in Missouri. He grew up on the Mississippi River and later steered steamboats on it. So today is all about rivers.",
+    questions: [
+      { level: "Easy", q: "In Row, Row, Row Your Boat, how many times do you sing \"merrily\"?", a: 4, type: "ratio", unit: "times",
+        fact: "4: merrily, merrily, merrily, merrily, life is but a dream. 🚣" },
+      { level: "Easy-medium", q: "How many states does the Mississippi River touch?", a: 10, type: "ratio", unit: "states",
+        fact: "10, from Minnesota all the way down to Louisiana. 🗺️" },
+      { level: "Medium", q: "Niagara Falls is made of more than one waterfall. How many?", a: 3, type: "ratio", unit: "waterfalls",
+        fact: "3: Horseshoe Falls, American Falls and the little Bridal Veil Falls. 🌊" },
+      { level: "Medium-hard", q: "How many miles long is the Grand Canyon?", a: 277, type: "ratio", unit: "miles",
+        fact: "277 river miles, and about a mile deep. The Colorado River carved it. 🏜️" },
+      { level: "Hard", q: "Twain came and went with Halley's Comet. How old was he when he died?", a: 74, type: "ratio", unit: "years old",
+        fact: "74. He predicted he would go out with the comet, and he died the day after it was closest to the sun in 1910. ☄️" }
+    ]
   }
 };
