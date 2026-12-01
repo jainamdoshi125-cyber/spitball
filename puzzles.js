@@ -1375,5 +1375,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "Twain came and went with Halley's Comet. How old was he when he died?", a: 74, type: "ratio", unit: "years old",
         fact: "74. He predicted he would go out with the comet, and he died the day after it was closest to the sun in 1910. ☄️" }
     ]
+  },
+  "2026-12-01": {
+    rebus: {
+      tiles: [{ e: "❄️" }, { e: "🛹" }],
+      alt: "Rebus: a snowflake, plus a skateboard",
+      answers: ["snowboard", "snowboards", "snowboarding", "snowboarder", "snowboarders"],
+      display: "Snowboard",
+      hint: "You ride it down a snowy mountain. Cold white flakes, plus a board."
+    },
+    theme: "Winter",
+    hype: ["Snow day!", "Ice cold!", "Cool as ice!"],
+    oof: ["Brain freeze.", "Slipped on the ice.", "Snowed under."],
+    snippet: "On this day in 1959, a group of countries signed a deal to keep <strong>Antarctica</strong> peaceful and saved for science. And December is here, so today is all about winter.",
+    questions: [
+      { level: "Easy", q: "How many big snowballs make a classic snowman?", a: 3, type: "ratio", unit: "snowballs",
+        fact: "3: a big one on the bottom, a middle one and a head. ⛄" },
+      { level: "Easy-medium", q: "At how many degrees Fahrenheit does water freeze?", a: 32, type: "ratio", unit: "degrees",
+        fact: "32 degrees Fahrenheit, which is 0 in Celsius. 🧊" },
+      { level: "Medium", q: "If the groundhog sees his shadow, how many more weeks of winter?", a: 6, type: "ratio", unit: "weeks",
+        fact: "6 more weeks, according to Punxsutawney Phil. 🦫" },
+      { level: "Medium-hard", q: "In Home Alone, how old is Kevin?", a: 8, type: "ratio", unit: "years old",
+        fact: "8. His family flew to Paris for Christmas and forgot him. 🏠" },
+      { level: "Hard", q: "In what year did Disney's Frozen come out?", a: 2013, type: "year", unit: "year",
+        fact: "2013. Let It Go won the Oscar for best song. ❄️" }
+    ]
   }
 };
