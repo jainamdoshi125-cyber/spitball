@@ -1400,5 +1400,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did Disney's Frozen come out?", a: 2013, type: "year", unit: "year",
         fact: "2013. Let It Go won the Oscar for best song. ❄️" }
     ]
+  },
+  "2026-12-02": {
+    rebus: {
+      tiles: [{ e: "🐦‍⬛" }, { e: "🐜" }],
+      alt: "Rebus: a black bird, plus an ant",
+      answers: ["croissant", "croissants"],
+      display: "Croissant",
+      hint: "A flaky French pastry. A black bird, plus a tiny bug."
+    },
+    theme: "France",
+    hype: ["Ooh la la!", "Magnifique!", "Très bien!"],
+    oof: ["Sacré bleu!", "Oh non!", "Pas bon."],
+    snippet: "On this day in 1804, <strong>Napoleon</strong> crowned himself Emperor of France in Paris. So today is all about France.",
+    questions: [
+      { level: "Easy", q: "How many colors are on the French flag?", a: 3, type: "ratio", unit: "colors",
+        fact: "3: blue, white and red. 🇫🇷" },
+      { level: "Easy-medium", q: "About how many years did it take to build the Eiffel Tower?", a: 2, type: "ratio", unit: "years",
+        fact: "About 2: two years, two months and five days. Record time! 🗼" },
+      { level: "Medium", q: "How many stages are in the Tour de France bike race?", a: 21, type: "ratio", unit: "stages",
+        fact: "21 stages, covering more than 2,000 miles in about three weeks. 🚴" },
+      { level: "Medium-hard", q: "How old was Napoleon when he crowned himself emperor?", a: 35, type: "ratio", unit: "years old",
+        fact: "35. He even took the crown from the Pope and put it on his own head. 👑" },
+      { level: "Hard", q: "In what year did the Eiffel Tower open?", a: 1889, type: "year", unit: "year",
+        fact: "1889, for a big world's fair. It was the tallest structure on Earth until 1930. 🥐" }
+    ]
   }
 };
