@@ -1425,5 +1425,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did the Eiffel Tower open?", a: 1889, type: "year", unit: "year",
         fact: "1889, for a big world's fair. It was the tallest structure on Earth until 1930. 🥐" }
     ]
+  },
+  "2026-12-03": {
+    rebus: {
+      tiles: [{ e: "🧠" }, { e: "📱" }],
+      alt: "Rebus: a brain, plus a mobile phone",
+      answers: ["smartphone", "smartphones"],
+      display: "Smartphone",
+      hint: "What most people text on. Another word for clever, plus a phone."
+    },
+    theme: "Texting",
+    hype: ["LOL, nailed it!", "OMG yes!", "Sent with love! 💌"],
+    oof: ["Left on read.", "Typo.", "Autocorrect strikes again."],
+    snippet: "On this day long ago, an engineer in England sent the world's very first <strong>text message</strong>, from a computer to a phone. So today is all about texting.",
+    questions: [
+      { level: "Easy", q: "How many buttons are on a classic phone keypad?", a: 12, type: "ratio", unit: "buttons",
+        fact: "12: the numbers 0 to 9, plus * and #. ☎️" },
+      { level: "Easy-medium", q: "When someone is typing a text to you, how many dots appear?", a: 3, type: "ratio", unit: "dots",
+        fact: "3 bouncing dots, the most suspenseful wait in texting. 💭" },
+      { level: "Medium", q: "On an old flip phone, how many taps did it take to type S?", a: 4, type: "ratio", unit: "taps",
+        fact: "4. The 7 key held P, Q, R and S, so S took four taps. 📟" },
+      { level: "Medium-hard", q: "On an iPhone, how many minutes do you have to edit a sent text?", a: 15, type: "ratio", unit: "minutes",
+        fact: "15 minutes, and up to five edits. To unsend, you only get 2 minutes. ✏️" },
+      { level: "Hard", q: "In what year was the first text message sent?", a: 1992, type: "year", unit: "year",
+        fact: "1992. It simply said \"Merry Christmas,\" and the engineer who sent it was 22. 🎄" }
+    ]
   }
 };
