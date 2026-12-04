@@ -1450,5 +1450,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was the first text message sent?", a: 1992, type: "year", unit: "year",
         fact: "1992. It simply said \"Merry Christmas,\" and the engineer who sent it was 22. 🎄" }
     ]
+  },
+  "2026-12-04": {
+    rebus: {
+      tiles: [{ e: "💨" }, { e: "🏙️" }],
+      alt: "Rebus: a gust of wind, plus a city skyline",
+      answers: ["windycity", "thewindycity"],
+      display: "Windy City",
+      hint: "Chicago's famous nickname. A gust of air, plus a skyline."
+    },
+    theme: "Chicago",
+    hype: ["Da Bears would be proud!", "Deep dish delicious!", "Windy City winner!"],
+    oof: ["Blown away.", "Lost in the Loop.", "Ketchup on a hot dog."],
+    snippet: "On this day in 1674, explorer <strong>Jacques Marquette</strong> built a cabin by the Chicago River, long before there was a city. So today is all about Chicago.",
+    questions: [
+      { level: "Easy", q: "How many NBA titles did Michael Jordan win with the Chicago Bulls?", a: 6, type: "ratio", unit: "titles",
+        fact: "6, and he was Finals MVP every single time. 🏀" },
+      { level: "Easy-medium", q: "How many stars are on Chicago's city flag?", a: 4, type: "ratio", unit: "stars",
+        fact: "4 red stars. One of them stands for the Great Chicago Fire. ⭐" },
+      { level: "Medium", q: "Before 2016, how many years had the Cubs gone without a World Series win?", a: 108, type: "ratio", unit: "years",
+        fact: "108 years, from 1908 to 2016. It was the longest drought in American sports. ⚾" },
+      { level: "Medium-hard", q: "How many tons does Chicago's giant Bean sculpture weigh?", a: 110, type: "ratio", unit: "tons",
+        fact: "About 110 tons, roughly as much as 15 elephants. Its real name is Cloud Gate. 🫘" },
+      { level: "Hard", q: "In what year was the Great Chicago Fire?", a: 1871, type: "year", unit: "year",
+        fact: "1871. Legend blames Mrs. O'Leary's cow for kicking over a lantern. 🐄" }
+    ]
   }
 };
