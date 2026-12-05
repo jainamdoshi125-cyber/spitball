@@ -1475,5 +1475,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was the Great Chicago Fire?", a: 1871, type: "year", unit: "year",
         fact: "1871. Legend blames Mrs. O'Leary's cow for kicking over a lantern. 🐄" }
     ]
+  },
+  "2026-12-05": {
+    rebus: {
+      tiles: [{ e: "🥇" }, { e: "🐟" }],
+      alt: "Rebus: a gold medal, plus a fish",
+      answers: ["goldfish", "goldfishes"],
+      display: "Goldfish",
+      hint: "A little orange pet that swims in a bowl. A first place medal, plus a swimmer."
+    },
+    theme: "Gold",
+    hype: ["Gold medal guess!", "Struck gold!", "Pure gold!"],
+    oof: ["Fool's gold.", "Panned out empty.", "All that glitters..."],
+    snippet: "On this day long ago, President James Polk told Congress there really was <strong>gold</strong> in California, and the Gold Rush took off. So today is all about gold.",
+    questions: [
+      { level: "Easy", q: "A golden wedding anniversary celebrates how many years of marriage?", a: 50, type: "ratio", unit: "years",
+        fact: "50 years. Silver is 25, and diamond is 60. 💛" },
+      { level: "Easy-medium", q: "How many golden tickets did Willy Wonka hide in his candy bars?", a: 5, type: "ratio", unit: "tickets",
+        fact: "5, and Charlie Bucket found the last one. 🍫" },
+      { level: "Medium", q: "How many karats is pure gold?", a: 24, type: "ratio", unit: "karats",
+        fact: "24 karats. Most rings are 14 karats, which is a little more than half gold. 💍" },
+      { level: "Medium-hard", q: "About how many people rushed to California for gold, in thousands?", a: 300, type: "ratio", unit: "thousand people",
+        fact: "About 300,000 came by land and sea. The 1849 crowd gave the 49ers their name. ⛏️" },
+      { level: "Hard", q: "In what year was gold found at Sutter's Mill in California?", a: 1848, type: "year", unit: "year",
+        fact: "1848. A worker named James Marshall spotted shiny flakes in a stream. ✨" }
+    ]
   }
 };
