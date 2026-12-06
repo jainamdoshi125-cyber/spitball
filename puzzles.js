@@ -1500,5 +1500,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was gold found at Sutter's Mill in California?", a: 1848, type: "year", unit: "year",
         fact: "1848. A worker named James Marshall spotted shiny flakes in a stream. ✨" }
     ]
+  },
+  "2026-12-06": {
+    rebus: {
+      tiles: [{ e: "👩" }, { e: "🪿" }],
+      alt: "Rebus: a woman, plus a goose",
+      answers: ["mothergoose"],
+      display: "Mother Goose",
+      hint: "The made-up author of classic nursery rhymes. A mom, plus a honking bird."
+    },
+    theme: "Nursery Rhymes",
+    hype: ["Jack be nimble!", "Hey diddle diddle!", "Twinkle twinkle, little star!"],
+    oof: ["Humpty Dumpty fell.", "Down came the rain.", "Ashes, ashes, we all fall down."],
+    snippet: "On this day in 1877, <strong>Thomas Edison</strong> made one of the very first sound recordings. He shouted Mary Had a Little Lamb into his new machine. So today is all about nursery rhymes.",
+    questions: [
+      { level: "Easy", q: "How many bags full does Baa Baa Black Sheep have?", a: 3, type: "ratio", unit: "bags",
+        fact: "3 bags full: one for the master, one for the dame and one for the little boy. 🐑" },
+      { level: "Easy-medium", q: "In Hickory Dickory Dock, what time does the clock strike?", a: 1, type: "ratio", unit: "",
+        fact: "1 o'clock, and the mouse ran down. 🐭" },
+      { level: "Medium", q: "How many blackbirds were baked in a pie in Sing a Song of Sixpence?", a: 24, type: "ratio", unit: "blackbirds",
+        fact: "24, or \"four and twenty.\" When the pie was opened, the birds began to sing. 🥧" },
+      { level: "Medium-hard", q: "How many verses does This Old Man have?", a: 10, type: "ratio", unit: "verses",
+        fact: "10. He played knick-knack on everything from his thumb to his hen. 🦴" },
+      { level: "Hard", q: "How old was Thomas Edison when he recorded Mary Had a Little Lamb?", a: 30, type: "ratio", unit: "years old",
+        fact: "30. He was amazed when the machine played his own voice right back. 🎙️" }
+    ]
   }
 };
