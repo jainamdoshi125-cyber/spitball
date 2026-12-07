@@ -1525,5 +1525,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "How old was Thomas Edison when he recorded Mary Had a Little Lamb?", a: 30, type: "ratio", unit: "years old",
         fact: "30. He was amazed when the machine played his own voice right back. 🎙️" }
     ]
+  },
+  "2026-12-07": {
+    rebus: {
+      tiles: [{ e: "🌍" }, { e: "🦆" }],
+      alt: "Rebus: planet Earth, plus a duck",
+      answers: ["earthquake", "earthquakes"],
+      display: "Earthquake",
+      hint: "When the ground starts shaking. Our planet, plus the sound a duck makes."
+    },
+    theme: "Planet Earth",
+    hype: ["Out of this world!", "Down to earth genius!", "Earth-shattering!"],
+    oof: ["Lost in space.", "Off the map.", "Earth to you?"],
+    snippet: "On this day long ago, astronauts heading to the Moon snapped <strong>The Blue Marble</strong>, the famous photo of the whole Earth floating in space. So today is all about our planet.",
+    questions: [
+      { level: "Easy", q: "How many continents are there?", a: 7, type: "ratio", unit: "continents",
+        fact: "7: Africa, Antarctica, Asia, Australia, Europe, North America and South America. 🌍" },
+      { level: "Easy-medium", q: "How many astronauts flew on Apollo 17, the mission that took the photo?", a: 3, type: "ratio", unit: "astronauts",
+        fact: "3. Two walked on the Moon while the third circled above. It was the last Moon landing. 🚀" },
+      { level: "Medium", q: "How many oceans are there on Earth?", a: 5, type: "ratio", unit: "oceans",
+        fact: "5: Pacific, Atlantic, Indian, Arctic and Southern. Old maps showed 4 before the Southern Ocean got its official name. 🌊" },
+      { level: "Medium-hard", q: "How tall is Mount Everest, in feet?", a: 29032, type: "ratio", unit: "feet",
+        fact: "29,032 feet, more than five miles high. It got about two feet taller after a new measurement in 2020. 🏔️" },
+      { level: "Hard", q: "In what year was the Blue Marble photo taken?", a: 1972, type: "year", unit: "year",
+        fact: "1972. It's one of the most shared photos in history. 📸" }
+    ]
   }
 };
