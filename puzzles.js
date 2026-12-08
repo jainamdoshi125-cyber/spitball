@@ -1550,5 +1550,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was the Blue Marble photo taken?", a: 1972, type: "year", unit: "year",
         fact: "1972. It's one of the most shared photos in history. 📸" }
     ]
+  },
+  "2026-12-08": {
+    rebus: {
+      tiles: [{ e: "🚩" }, { e: "🎣" }],
+      alt: "Rebus: a red flag, plus a fishing rod",
+      answers: ["flagpole", "flagpoles"],
+      display: "Flagpole",
+      hint: "What a flag flies on. A red flag, plus a fishing rod."
+    },
+    theme: "Flags",
+    hype: ["Flying high!", "Raise the flag!", "Star spangled!"],
+    oof: ["Half mast.", "Red flag.", "Waving the white flag."],
+    snippet: "On this day in 1955, Europe picked a blue <strong>flag</strong> with a circle of gold stars. The European Union flies it today. So today is all about flags.",
+    questions: [
+      { level: "Easy", q: "How many stars are on the American flag?", a: 50, type: "ratio", unit: "stars",
+        fact: "50, one for each state. 🇺🇸" },
+      { level: "Easy-medium", q: "How many countries are in the European Union?", a: 27, type: "ratio", unit: "countries",
+        fact: "27, from Ireland to Cyprus. It was 28 until the UK left in 2020. 🇪🇺" },
+      { level: "Medium", q: "How many points does the maple leaf on Canada's flag have?", a: 11, type: "ratio", unit: "points",
+        fact: "11. An early design had 13, but it looked blurry flapping in the wind. 🍁" },
+      { level: "Medium-hard", q: "How many gold stars are on the European Union's flag?", a: 12, type: "ratio", unit: "stars",
+        fact: "12, and it never changes. The number stands for unity, not the number of countries. ⭐" },
+      { level: "Hard", q: "In what year did the American flag get its 50th star?", a: 1960, type: "year", unit: "year",
+        fact: "1960, the summer after Hawaii became a state. A high school student designed it for a class project. 🏝️" }
+    ]
   }
 };
