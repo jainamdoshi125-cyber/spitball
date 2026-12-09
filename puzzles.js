@@ -1575,5 +1575,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did the American flag get its 50th star?", a: 1960, type: "year", unit: "year",
         fact: "1960, the summer after Hawaii became a state. A high school student designed it for a class project. 🏝️" }
     ]
+  },
+  "2026-12-09": {
+    rebus: {
+      tiles: [{ e: "🫚" }, { e: "🍞" }],
+      alt: "Rebus: a ginger root, plus a loaf of bread",
+      answers: ["gingerbread", "gingerbreads"],
+      display: "Gingerbread",
+      hint: "A Christmas cookie you can build a house with. A spicy root, plus a loaf."
+    },
+    theme: "Christmas Classics",
+    hype: ["Ho ho ho!", "Straight to the nice list!", "Sleigh!"],
+    oof: ["Good grief.", "Lump of coal.", "Bah, humbug."],
+    snippet: "On this day, <strong>A Charlie Brown Christmas</strong> first aired on TV, with a sad little tree and a lot of jazz. Families still watch it every year. So today is all about Christmas classics.",
+    questions: [
+      { level: "Easy", q: "How many sizes did the Grinch's heart grow?", a: 3, type: "ratio", unit: "sizes",
+        fact: "3. Before that, it was two sizes too small. 💚" },
+      { level: "Easy-medium", q: "How many cents does Lucy charge for advice in Peanuts?", a: 5, type: "ratio", unit: "cents",
+        fact: "5 cents. Charlie Brown pays her a nickel in A Charlie Brown Christmas too. 🪙" },
+      { level: "Medium", q: "How many main food groups do elves have in the movie Elf?", a: 4, type: "ratio", unit: "food groups",
+        fact: "4: candy, candy canes, candy corns and syrup. 🍬" },
+      { level: "Medium-hard", q: "How many shots does Ralphie's dream BB gun hold in A Christmas Story?", a: 200, type: "ratio", unit: "shots",
+        fact: "200. Ralphie brings up that BB gun 28 times in the movie. 🎯" },
+      { level: "Hard", q: "In what year did A Charlie Brown Christmas first air on TV?", a: 1965, type: "year", unit: "year",
+        fact: "1965. More than 15 million homes tuned in, and it won an Emmy the next year. 🎄" }
+    ]
   }
 };
