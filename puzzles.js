@@ -1600,5 +1600,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did A Charlie Brown Christmas first air on TV?", a: 1965, type: "year", unit: "year",
         fact: "1965. More than 15 million homes tuned in, and it won an Emmy the next year. 🎄" }
     ]
+  },
+  "2026-12-10": {
+    rebus: {
+      tiles: [{ e: "🔵" }, { e: "🎀" }],
+      alt: "Rebus: a blue circle, plus a bow",
+      answers: ["blueribbon", "blueribbons"],
+      display: "Blue Ribbon",
+      hint: "First prize at the county fair. A color, plus a bow."
+    },
+    theme: "Prizes",
+    hype: ["Grand prize!", "Winner winner!", "Come on down!"],
+    oof: ["Zonk!", "Bankrupt!", "Better luck next spin."],
+    snippet: "On this day, the very first <strong>Nobel Prizes</strong> were handed out in Sweden and Norway. They are still given out on this date every year. So today is all about prizes.",
+    questions: [
+      { level: "Easy", q: "How many doors do players pick from on Let's Make a Deal?", a: 3, type: "ratio", unit: "doors",
+        fact: "3. Behind one might be a new car. Behind another, a joke prize like a goat. 🚪" },
+      { level: "Easy-medium", q: "How many players stand in Contestants' Row on The Price Is Right?", a: 4, type: "ratio", unit: "players",
+        fact: "4. Each one hears \"Come on down!\" when their name is called. 🎤" },
+      { level: "Medium", q: "How old was Malala when she won the Nobel Peace Prize?", a: 17, type: "ratio", unit: "years old",
+        fact: "17, the youngest Nobel winner ever. She heard the news in chemistry class and finished her school day. 📚" },
+      { level: "Medium-hard", q: "How many wedges are on the Wheel of Fortune wheel?", a: 24, type: "ratio", unit: "wedges",
+        fact: "24, including the dreaded Bankrupt. 🎡" },
+      { level: "Hard", q: "In what year were the first Nobel Prizes handed out?", a: 1901, type: "year", unit: "year",
+        fact: "1901, five years to the day after Alfred Nobel died. 🏅" }
+    ]
   }
 };
