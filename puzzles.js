@@ -1625,5 +1625,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year were the first Nobel Prizes handed out?", a: 1901, type: "year", unit: "year",
         fact: "1901, five years to the day after Alfred Nobel died. 🏅" }
     ]
+  },
+  "2026-12-11": {
+    rebus: {
+      tiles: [{ e: "⬆️" }, { e: "✂️" }],
+      alt: "Rebus: an arrow pointing up, plus scissors",
+      answers: ["uppercut", "uppercuts"],
+      display: "Uppercut",
+      hint: "A punch that comes up from below. An arrow pointing up, plus what scissors do."
+    },
+    theme: "Boxing",
+    hype: ["Knockout!", "Undisputed champ!", "The Greatest!"],
+    oof: ["Saved by the bell.", "Glass jaw.", "Throw in the towel."],
+    snippet: "On this day, <strong>Muhammad Ali</strong> stepped into the ring for the very last time, in a fight in the Bahamas. So today is all about boxing.",
+    questions: [
+      { level: "Easy", q: "How many seconds does a knocked-down boxer get to stand back up?", a: 10, type: "ratio", unit: "seconds",
+        fact: "10. If they're not up by then, it's a knockout. 🔟" },
+      { level: "Easy-medium", q: "How many minutes long is each round of a heavyweight fight?", a: 3, type: "ratio", unit: "minutes",
+        fact: "3, with a 1 minute break in between to catch your breath. ⏱️" },
+      { level: "Medium", q: "How many rounds are in a heavyweight title fight?", a: 12, type: "ratio", unit: "rounds",
+        fact: "12. Title fights used to be 15 rounds, until the 1980s. 🔔" },
+      { level: "Medium-hard", q: "How many steps does Rocky run up in Philadelphia?", a: 72, type: "ratio", unit: "steps",
+        fact: "72. Tens of thousands of fans run up them like Rocky every year. 🏃" },
+      { level: "Hard", q: "How old was Muhammad Ali in his last fight?", a: 39, type: "ratio", unit: "years old",
+        fact: "39, about a month shy of his 40th birthday. 🥊" }
+    ]
   }
 };
