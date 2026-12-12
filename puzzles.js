@@ -1650,5 +1650,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "How old was Muhammad Ali in his last fight?", a: 39, type: "ratio", unit: "years old",
         fact: "39, about a month shy of his 40th birthday. 🥊" }
     ]
+  },
+  "2026-12-12": {
+    rebus: {
+      tiles: [{ e: "🫖" }, { e: "⏰" }],
+      alt: "Rebus: a teapot, plus an alarm clock",
+      answers: ["teetime", "teetimes"],
+      display: "Tee Time",
+      hint: "When your round of golf starts. A teapot, plus a clock."
+    },
+    theme: "Golf",
+    hype: ["Hole in one!", "Right down the fairway!", "Birdie!"],
+    oof: ["In the sand trap.", "Shanked it.", "Lost ball."],
+    snippet: "On this day, a Boston dentist named <strong>George Grant</strong> got a patent for a wooden golf tee. Before that, golfers piled up wet sand to set their ball on. So today is all about golf.",
+    questions: [
+      { level: "Easy", q: "How many holes are on a full golf course?", a: 18, type: "ratio", unit: "holes",
+        fact: "18, split into a front nine and a back nine. ⛳" },
+      { level: "Easy-medium", q: "How many golf balls has anyone hit on the Moon?", a: 2, type: "ratio", unit: "golf balls",
+        fact: "2. Astronaut Alan Shepard snuck a club onto Apollo 14 in 1971. 🌙" },
+      { level: "Medium", q: "How old was Tiger Woods when he won his first Masters?", a: 21, type: "ratio", unit: "years old",
+        fact: "21, the youngest Masters winner ever, and he won by 12 strokes. 🐯" },
+      { level: "Medium-hard", q: "How many clubs can a golfer carry in their bag?", a: 14, type: "ratio", unit: "clubs",
+        fact: "14. Carry a 15th and it costs you penalty strokes. 🏌️" },
+      { level: "Hard", q: "How many major championships has Tiger Woods won?", a: 15, type: "ratio", unit: "majors",
+        fact: "15, second only to Jack Nicklaus with 18. 🏆" }
+    ]
   }
 };
