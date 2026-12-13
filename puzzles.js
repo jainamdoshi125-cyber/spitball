@@ -1675,5 +1675,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "How many major championships has Tiger Woods won?", a: 15, type: "ratio", unit: "majors",
         fact: "15, second only to Jack Nicklaus with 18. 🏆" }
     ]
+  },
+  "2026-12-13": {
+    rebus: {
+      tiles: [{ e: "🐑" }, { e: "🐕" }],
+      alt: "Rebus: a sheep, plus a dog",
+      answers: ["sheepdog", "sheepdogs"],
+      display: "Sheepdog",
+      hint: "A farm dog that herds the flock. A woolly animal, plus a pup."
+    },
+    theme: "New Zealand",
+    hype: ["Sweet as!", "Kia ora!", "Legend!"],
+    oof: ["Lost in Middle-earth.", "Not quite, mate.", "Fly, you fools!"],
+    snippet: "On this day, Dutch explorer <strong>Abel Tasman</strong> became the first European to spot New Zealand. Today it's famous for sheep, rugby and hobbits. So today is all about New Zealand.",
+    questions: [
+      { level: "Easy", q: "How many main islands make up New Zealand?", a: 2, type: "ratio", unit: "islands",
+        fact: "2: the North Island and the South Island, plus hundreds of little ones. 🏝️" },
+      { level: "Easy-medium", q: "How many members are in the Fellowship of the Ring?", a: 9, type: "ratio", unit: "members",
+        fact: "9: four hobbits, two men, an elf, a dwarf and a wizard. 💍" },
+      { level: "Medium", q: "How many players does a rugby team put on the field?", a: 15, type: "ratio", unit: "players",
+        fact: "15. New Zealand's team, the All Blacks, performs the haka, a Māori challenge dance, before each game. 🏉" },
+      { level: "Medium-hard", q: "How old does Bilbo turn at his big party in The Lord of the Rings?", a: 111, type: "ratio", unit: "years old",
+        fact: "111, or as hobbits say, eleventy-one. 🎂" },
+      { level: "Hard", q: "In what year did women in New Zealand first get the vote?", a: 1893, type: "year", unit: "year",
+        fact: "1893, the first country to let all women vote. The US followed in 1920. 🗳️" }
+    ]
   }
 };
