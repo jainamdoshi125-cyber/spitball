@@ -1700,5 +1700,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did women in New Zealand first get the vote?", a: 1893, type: "year", unit: "year",
         fact: "1893, the first country to let all women vote. The US followed in 1920. 🗳️" }
     ]
+  },
+  "2026-12-14": {
+    rebus: {
+      tiles: [{ e: "⬆️" }, { e: "⭐" }],
+      alt: "Rebus: an arrow pointing up, plus a star",
+      answers: ["northstar", "northstars"],
+      display: "North Star",
+      hint: "Explorers steered by it at night. The way up points on a map, plus a star."
+    },
+    theme: "Explorers",
+    hype: ["Trailblazer!", "X marks the spot!", "Land ho!"],
+    oof: ["Lost at sea.", "Wrong way, captain.", "Off the map."],
+    snippet: "On this day, Norwegian explorer <strong>Roald Amundsen</strong> became the first person to reach the South Pole, beating a British team by about a month. So today is all about explorers.",
+    questions: [
+      { level: "Easy", q: "How many ships did Columbus sail with in 1492?", a: 3, type: "ratio", unit: "ships",
+        fact: "3: the Niña, the Pinta and the Santa María. ⛵" },
+      { level: "Easy-medium", q: "How many days does it take to go around the world in Jules Verne's famous book?", a: 80, type: "ratio", unit: "days",
+        fact: "80, right there in the title: Around the World in 80 Days. 🎈" },
+      { level: "Medium", q: "How many Indiana Jones movies are there?", a: 5, type: "ratio", unit: "movies",
+        fact: "5, from Raiders of the Lost Ark in 1981 to Dial of Destiny in 2023. 🤠" },
+      { level: "Medium-hard", q: "Magellan set off to sail around the world with 5 ships. How many made it back?", a: 1, type: "ratio", unit: "",
+        fact: "Just 1, the Victoria, with 18 worn-out sailors on board. Magellan himself died on the way. 🌍" },
+      { level: "Hard", q: "In what year did someone first reach the South Pole?", a: 1911, type: "year", unit: "year",
+        fact: "1911, after 57 days on the trail with sled dogs. 🐕" }
+    ]
   }
 };
