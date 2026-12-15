@@ -1725,5 +1725,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did someone first reach the South Pole?", a: 1911, type: "year", unit: "year",
         fact: "1911, after 57 days on the trail with sled dogs. 🐕" }
     ]
+  },
+  "2026-12-15": {
+    rebus: {
+      tiles: [{ e: "🥩" }, { e: "⚽" }],
+      alt: "Rebus: a piece of meat, plus a soccer ball",
+      answers: ["meatball", "meatballs"],
+      display: "Meatball",
+      hint: "Spaghetti's best friend. Something from the butcher, plus something you kick."
+    },
+    theme: "Italy",
+    hype: ["Bellissimo!", "Chef's kiss!", "Mamma mia, nailed it!"],
+    oof: ["That one leaned too far.", "Mamma mia...", "Overcooked."],
+    snippet: "On this day, the <strong>Leaning Tower of Pisa</strong> reopened to visitors after more than a decade of work to keep it from toppling over. Engineers fixed it without losing the famous lean. So today is all about Italy.",
+    questions: [
+      { level: "Easy", q: "How many Mario brothers are there?", a: 2, type: "ratio", unit: "brothers",
+        fact: "2: Mario and Luigi, the world's most famous Italian plumbers. 🍄" },
+      { level: "Easy-medium", q: "How many hills is Rome built on?", a: 7, type: "ratio", unit: "hills",
+        fact: "7. The Palatine Hill, where emperors lived, gave us the word palace. 🏛️" },
+      { level: "Medium", q: "How many floors does the Leaning Tower of Pisa have?", a: 8, type: "ratio", unit: "floors",
+        fact: "8, with seven bells at the very top, one for each note of the scale. 🔔" },
+      { level: "Medium-hard", q: "How many years did it take to build the Leaning Tower?", a: 199, type: "ratio", unit: "years",
+        fact: "199 years, from 1173 to 1372. It started sinking just 5 years in. 🏗️" },
+      { level: "Hard", q: "How old was Michelangelo when he finished the Sistine Chapel ceiling?", a: 37, type: "ratio", unit: "years old",
+        fact: "37. He spent four years on it, painting mostly standing up with his head tipped back. 🎨" }
+    ]
   }
 };
