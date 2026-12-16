@@ -1750,5 +1750,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "How old was Michelangelo when he finished the Sistine Chapel ceiling?", a: 37, type: "ratio", unit: "years old",
         fact: "37. He spent four years on it, painting mostly standing up with his head tipped back. 🎨" }
     ]
+  },
+  "2026-12-16": {
+    rebus: {
+      tiles: [{ e: "🗽" }, { e: "🔔" }],
+      alt: "Rebus: the Statue of Liberty, plus a bell",
+      answers: ["libertybell", "libertybells"],
+      display: "Liberty Bell",
+      hint: "A cracked bell in Philadelphia. A famous statue's first name, plus a bell."
+    },
+    theme: "America's Founding",
+    hype: ["We the people!", "Revolutionary!", "Tea-rrific!"],
+    oof: ["Off by a whole revolution.", "Cracked like the Liberty Bell.", "Not self-evident."],
+    snippet: "On this day, colonists in disguise boarded three British ships and dumped their tea into the harbor to protest a tax. It became known as the <strong>Boston Tea Party</strong>. So today is all about America's founding.",
+    questions: [
+      { level: "Easy", q: "How many amendments are in the Bill of Rights?", a: 10, type: "ratio", unit: "amendments",
+        fact: "10. The First one protects free speech, religion and the press. 📜" },
+      { level: "Easy-medium", q: "How many colonies broke away from Britain to form the United States?", a: 13, type: "ratio", unit: "colonies",
+        fact: "13, which is why the flag has 13 stripes. 🇺🇸" },
+      { level: "Medium", q: "How many amendments does the US Constitution have today?", a: 27, type: "ratio", unit: "amendments",
+        fact: "27. The newest one passed in 1992, more than 200 years after it was first proposed. ⚖️" },
+      { level: "Medium-hard", q: "How old was Ben Franklin when he signed the Declaration of Independence?", a: 70, type: "ratio", unit: "years old",
+        fact: "70, the oldest signer. The youngest was just 26. ✍️" },
+      { level: "Hard", q: "In what year was the Boston Tea Party?", a: 1773, type: "year", unit: "year",
+        fact: "1773. They dumped 342 chests of tea, worth nearly $2 million today. 🫖" }
+    ]
   }
 };
