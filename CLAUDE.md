@@ -139,6 +139,16 @@ The leaderboard has its own page, opened with "🏅 See leaderboard" on the fina
 - The admin page has a "Leaderboard" card for the chosen day: the top 15 as players see it (named, nickname or no name), each with Rename and, for named entries, Hide or Show; named players who dropped out of the top 15 are listed underneath with Hide. Rename (added November 2, 2026, so Jai keeps name-changing rights even though his own devices are left off the board) calls the same `board_submit` step the game uses, with that player's device and round from the admin data, so it works for anyone currently in the top 15 and the player sees the new name too. A hidden name stays hidden even if renamed. Jai accepts that scores could be faked.
 - The leaderboard table and functions were added to Supabase on October 17, 2026, and widened from 10 to 15 places the same night.
 
+## Yesterday's winner
+
+The rebus screen opens with a small banner naming yesterday's #1 (Jai's idea, December 16, 2026): "👑 Yesterday's winner: Priya (942)" and "Can you take them on today? Let's find out."
+
+- It reads yesterday's board through the same public `day_board` step as the leaderboard, so no database change was needed and the same rules apply: names Jai has hidden never show, Jai's own devices are left out, and a winner who skipped adding a name shows their stand-in nickname (in italics).
+- "Yesterday" is the calendar day before today's puzzle date.
+- Ties name everyone tied ("Priya and Sneaky Moose"; past two, "and 2 more"). If yesterday's winner is this device it says "👑 You won yesterday with 960!" and "Can you defend your crown?" (or "You tied for first" when shared).
+- Nothing shows if nobody finished yesterday, if the #1 name was hidden, or if the database does not answer.
+- It only appears on the rebus screen. If the answer arrives while the player is already typing a guess, it waits, so the screen never shifts under the keyboard. When the keyboard opens, the existing keyboard handling scrolls the banner out of view and the pictures and answer box sit exactly where they did before.
+
 ## Result screens and sharing
 
 - After each answer: a themed reaction line, a bar showing where the guess landed, "You said" and "Answer", a fun fact, and the points. Only a true 0 touches the end of the bar.

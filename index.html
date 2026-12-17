@@ -134,6 +134,10 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .mine { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; color: var(--muted); }
 .mine b { color: var(--ink); font-family: var(--display); font-weight: 800; font-size: 17px; font-variant-numeric: tabular-nums; }
 .mine .pb { color: var(--hit-bg); font-weight: 700; }
+.yday { background: var(--tint); border-left: 4px solid var(--sun); border-radius: 10px; padding: 9px 12px; font-size: 15px; line-height: 1.35; display: flex; flex-direction: column; gap: 2px; }
+.yday b { font-weight: 800; color: var(--ink); }
+.yday b.auto { font-style: italic; font-weight: 600; }
+.yday span { color: var(--muted); font-size: 14px; }
 .rankbox { background: var(--tint); border-radius: var(--r-ui); padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 600; }
 .rankbox.win { background: var(--hit-bg); color: var(--hit-fg); }
 .rankbox strong { font-family: var(--display); font-weight: 800; font-size: 21px; line-height: 1.15; }
@@ -635,6 +639,7 @@ function render() {
       return '<div class="tile' + (t.t ? " txt" : "") + '">' + (t.e || t.t) + "</div>";
     }).join('<span class="plus">+</span>');
     h = open +
+      '<div class="yday" id="ydayBox"' + (YDAY_HTML ? "" : " hidden") + ">" + YDAY_HTML + "</div>" +
       '<p class="eyebrow"><span>Unlock today\'s theme</span><span class="tries" id="triesBox">' + triesHtml() + "</span></p>" +
       '<h2 class="sm">What do the pictures say?</h2>' +
       '<div class="rebus" id="rebusTiles" role="img" aria-label="' + PUZZLE.rebus.alt + '">' + tiles + "</div>" +
@@ -1159,6 +1164,35 @@ function selectShare() {
   var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
 }
 
+// ---------- yesterday's winner ----------
+// Jai's idea, December 16, 2026: the opening screen names yesterday's #1 and dares today's player to take them on.
+// It reads yesterday's leaderboard through the same public day_board step, so the same rules apply: a name Jai has
+// hidden never shows, his own devices are left out, and a winner who skipped adding a name shows their stand-in
+// nickname. Ties name everyone tied. If yesterday had no finishers, or the database does not answer, nothing shows.
+var YDAY_HTML = "";
+function dayBefore(day) { var d = new Date(day + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - 1); return d.toISOString().slice(0, 10); }
+function fetchYesterday() {
+  try {
+    rpc(BOARD_URL, { d: dayBefore(PUZZLE.day), me: myDevice() }).then(function (data) {
+      if (!data || !Array.isArray(data.top)) { return; }
+      var tops = data.top.filter(function (r) { return Number(r.rank) === 1; });
+      if (!tops.length) { return; }
+      var score = Number(tops[0].score).toLocaleString("en-US");
+      var mine = tops.some(function (r) { return r.mine; });
+      var names = tops.filter(function (r) { return !r.mine; }).map(function (r) { return "<b" + (r.auto ? ' class="auto"' : "") + ">" + esc(r.name) + "</b>"; });
+      var who = names.length <= 2 ? names.join(" and ") : names.slice(0, 2).join(", ") + " and " + (names.length - 2) + " more";
+      if (mine && !names.length) { YDAY_HTML = "<div>👑 You won yesterday with <b>" + score + "</b>!</div><span>Can you defend your crown? Let's find out.</span>"; }
+      else if (mine) { YDAY_HTML = "<div>👑 You tied for first yesterday with <b>" + score + "</b>!</div><span>Can you win it outright today? Let's find out.</span>"; }
+      else { YDAY_HTML = "<div>👑 Yesterday's winner" + (names.length > 1 ? "s" : "") + ": " + who + " (" + score + ")</div><span>Can you take them on today? Let's find out.</span>"; }
+      var box = document.getElementById("ydayBox"), input = document.getElementById("rebusInput");
+      // Never shift the screen under someone who is already typing their rebus guess.
+      if (!box || S.stage !== "rebus" || (input && document.activeElement === input)) { return; }
+      box.innerHTML = YDAY_HTML;
+      box.hidden = false;
+    }).catch(function () {});
+  } catch (err) {}
+}
+
 // ---------- how to play, shown once to a new player ----------
 // A new player is a browser that has never closed this popup and has never played before (no saved device ID).
 var howVeil = document.getElementById("howVeil");
@@ -1182,11 +1216,13 @@ if (PUZZLE) {
     if (back.t && back.t.day === PUZZLE.day && window.location.hostname && saved("spitball.notrack") !== "1") { T = back.t; }
     render();
     if (S.stage === "done") { CAME_BACK = true; fetchHigh(); }
+    if (S.stage === "rebus") { fetchYesterday(); }
   } else {
     reset();
     render();
     maybeShowHow();     // must run before trackStart, which saves the device ID
     trackStart();
+    fetchYesterday();
   }
 } else {
   document.getElementById("dateLabel").hidden = true;
