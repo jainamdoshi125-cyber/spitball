@@ -49,7 +49,7 @@ The puzzle changes for everyone at 12:01 AM Eastern time. If a day has no puzzle
 
 ## Daily puzzle workflow
 
-Jai asks for the next day's puzzle the day before. Send him the hook, rebus, theme, snippet, five questions, answers, levels (and any spread that breaks from its level) and a source for every fact. Publish only after he approves.
+Automatic with a review window (Jai's choice, December 16, 2026). Every day at 5 PM Eastern a check-in in the main Spitball chat drafts the next day's puzzle, fact-checks it, plays a test round and sends Jai the draft (answers hidden unless he asks). At 9 PM Eastern a second check-in publishes it, unless Jai has replied asking for a change (apply it) or a hold (do not publish). The 9 PM check-in then schedules the next day's 5 PM draft, so the routine keeps itself going. The step-by-step recipe for both check-ins lives in the "Daily routine" section of the private queue doc (below). If the chain ever breaks, the nightly 7:58 PM reminder will notice a missing puzzle. When Jai asks for a puzzle himself, send him the hook, rebus, theme, snippet, five questions, levels and sources, and publish when he says so.
 
 `puzzles.js` is public, so anyone can read it. Add a puzzle the evening before it goes live, never weeks ahead.
 
@@ -70,6 +70,10 @@ Planning ahead: Jai can approve several days at once. Approved puzzles that are 
   - No trick wording, no negatives ("how many do not"), no double conditions.
   - Before and after: "Counting each person only once, how many different people have been president of the United States?" becomes "How many people have been president of the United States?"; "A theater has to be a certain size to count as Broadway. What is the smallest number of seats it can have?" becomes "How many seats does a theater need to count as Broadway?"; "Calvin Coolidge was born in Vermont. Which number president was he?" is a question to drop, not reword.
 - Keep questions on the easy side, the hard slots especially (Jai's rule, November 16, 2026). Simple, fun, well-known answers beat impressive ones: the Genie's wishes, Mickey's age, a king's age.
+- No gotcha questions whose answer hinges on a trick of the name (Jai's call, December 11, 2026: "How many sides does a boxing ring have?" was "really bad").
+- No questions that need insider knowledge of a name: say "a rugby team", not "the All Blacks" (December 13, 2026).
+- No vague figures that "can be varied" (emperor penguin height, snow-to-rain ratio), and no disputed facts or dates. If sources disagree, pick a different question.
+- Before proposing anything, search `puzzles.js` for the question, the answer topic and the rebus, and read the rejected-questions notes in the private queue doc. Jai notices repeats.
 - The snippet must not give away any answer, including the year if a question asks for it.
 - The rebus pictures can be loose, but the accepted answers are strict (Jai's rule, November 11, 2026, after "car ball" passed for "carpool"). `answers` (lowercase, no spaces) holds only the real answer, its word forms (plural, -ing, -er) and true synonyms that mean the same thing. Never list a description of the pictures ("car8ball", "careightball") or a half-solved reading. The game itself forgives one typo (two for answers of 10 letters or more, none for 4 letters or fewer), so do not add misspellings either.
 - Each puzzle carries three themed `hype` lines and three themed `oof` lines for great and terrible guesses.
