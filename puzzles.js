@@ -1775,5 +1775,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was the Boston Tea Party?", a: 1773, type: "year", unit: "year",
         fact: "1773. They dumped 342 chests of tea, worth nearly $2 million today. 🫖" }
     ]
+  },
+  "2026-12-17": {
+    rebus: {
+      tiles: [{ e: "🛋️" }, { e: "🥔" }],
+      alt: "Rebus: a couch, plus a potato",
+      answers: ["couchpotato", "couchpotatoes"],
+      display: "Couch Potato",
+      hint: "Someone who watches TV all day. A sofa, plus a spud."
+    },
+    theme: "TV Families",
+    hype: ["Woo-hoo!", "Excellent!", "Best family ever!"],
+    oof: ["D'oh!", "Go to your room.", "Family meeting, now."],
+    snippet: "On this day, <strong>The Simpsons</strong> aired its very first full episode, a Christmas special. It became the longest-running scripted primetime show in American TV history. So today is all about TV families.",
+    questions: [
+      { level: "Easy", q: "How many kids are in The Brady Bunch?", a: 6, type: "ratio", unit: "kids",
+        fact: "6: three boys and three girls. 👨‍👩‍👧‍👦" },
+      { level: "Easy-medium", q: "How many fingers does Homer Simpson have on each hand?", a: 4, type: "ratio", unit: "fingers",
+        fact: "4. Almost every Simpsons character has four, which is quicker to draw. 🖐️" },
+      { level: "Medium", q: "How many Kardashian and Jenner sisters are there?", a: 5, type: "ratio", unit: "sisters",
+        fact: "5: Kourtney, Kim, Khloé, Kendall and Kylie. 💅" },
+      { level: "Medium-hard", q: "How many seasons did Modern Family run?", a: 11, type: "ratio", unit: "seasons",
+        fact: "11, from 2009 to 2020. It won the Emmy for best comedy five years in a row. 🏡" },
+      { level: "Hard", q: "In what year did The Simpsons first air as its own show?", a: 1989, type: "year", unit: "year",
+        fact: "1989. Over 13 million people watched that first episode. 🍩" }
+    ]
   }
 };
