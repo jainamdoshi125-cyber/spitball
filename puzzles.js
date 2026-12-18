@@ -1800,5 +1800,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did The Simpsons first air as its own show?", a: 1989, type: "year", unit: "year",
         fact: "1989. Over 13 million people watched that first episode. 🍩" }
     ]
+  },
+  "2026-12-18": {
+    rebus: {
+      tiles: [{ e: "🥜" }, { e: "🧨" }],
+      alt: "Rebus: a peanut, plus a firecracker",
+      answers: ["nutcracker", "nutcrackers"],
+      display: "Nutcracker",
+      hint: "A famous Christmas ballet, and a toy soldier that cracks nuts. A peanut, plus a firecracker."
+    },
+    theme: "Dance",
+    hype: ["Bravo!", "Encore!", "Nailed the landing!"],
+    oof: ["Two left feet.", "Stepped on some toes.", "Missed a beat."],
+    snippet: "On this day, a new Christmas ballet by <strong>Tchaikovsky</strong> opened in Russia, starring a toy soldier and a Sugar Plum Fairy. Now it's danced all over the world every December. So today is all about dance.",
+    questions: [
+      { level: "Easy", q: "How many people does it take to tango?", a: 2, type: "ratio", unit: "people",
+        fact: "2, just like the saying goes. 💃" },
+      { level: "Easy-medium", q: "How many basic foot positions are there in ballet?", a: 5, type: "ratio", unit: "positions",
+        fact: "5. Almost every ballet step starts and ends in one of them. 🩰" },
+      { level: "Medium", q: "How old is Baby in the movie Dirty Dancing?", a: 17, type: "ratio", unit: "years old",
+        fact: "17. The movie is set in the summer of 1963 at a resort in the Catskills. 🍉" },
+      { level: "Medium-hard", q: "How many Rockettes dance in the famous kick line?", a: 36, type: "ratio", unit: "dancers",
+        fact: "36. They've been kicking at Radio City Music Hall since it opened in 1932. 🦵" },
+      { level: "Hard", q: "In what year did The Nutcracker ballet first open?", a: 1892, type: "year", unit: "year",
+        fact: "1892. Critics didn't love it at first, but now nearly every ballet company puts it on each December. 🎄" }
+    ]
   }
 };
