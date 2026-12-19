@@ -1825,5 +1825,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did The Nutcracker ballet first open?", a: 1892, type: "year", unit: "year",
         fact: "1892. Critics didn't love it at first, but now nearly every ballet company puts it on each December. 🎄" }
     ]
+  },
+  "2026-12-19": {
+    rebus: {
+      tiles: [{ e: "💡" }, { e: "🏠" }],
+      alt: "Rebus: a light bulb, plus a house",
+      answers: ["lighthouse", "lighthouses"],
+      display: "Lighthouse",
+      hint: "A tall tower that guides ships at night. A light bulb, plus a house."
+    },
+    theme: "Ships",
+    hype: ["Full steam ahead!", "Smooth sailing!", "Ahoy, genius!"],
+    oof: ["Iceberg, dead ahead.", "Man overboard.", "Sunk."],
+    snippet: "On this day, the movie <strong>Titanic</strong> sailed into theaters. It became the first movie to earn more than a billion dollars around the world. So today is all about ships.",
+    questions: [
+      { level: "Easy", q: "How many days did it rain on Noah's Ark?", a: 40, type: "ratio", unit: "days",
+        fact: "40 days and 40 nights. 🌧️" },
+      { level: "Easy-medium", q: "How many men are in the tub in Rub-a-Dub-Dub?", a: 3, type: "ratio", unit: "men",
+        fact: "3: the butcher, the baker and the candlestick maker. 🛁" },
+      { level: "Medium", q: "How many castaways are stuck on Gilligan's Island?", a: 7, type: "ratio", unit: "castaways",
+        fact: "7. They set off on a three-hour tour and stayed stuck for three seasons. 🏝️" },
+      { level: "Medium-hard", q: "How many Oscars did the movie Titanic win?", a: 11, type: "ratio", unit: "Oscars",
+        fact: "11, tying Ben-Hur for the most ever. My Heart Will Go On won one too. 🏆" },
+      { level: "Hard", q: "How many lifeboats did the Titanic carry?", a: 20, type: "ratio", unit: "lifeboats",
+        fact: "20, with room for only about half the people on board. 🛟" }
+    ]
   }
 };
