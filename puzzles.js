@@ -1850,5 +1850,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "How many lifeboats did the Titanic carry?", a: 20, type: "ratio", unit: "lifeboats",
         fact: "20, with room for only about half the people on board. 🛟" }
     ]
+  },
+  "2026-12-20": {
+    rebus: {
+      tiles: [{ e: "🪨" }, { e: "🧻" }],
+      alt: "Rebus: a rock, plus a roll of paper",
+      answers: ["rockandroll", "rocknroll"],
+      display: "Rock and Roll",
+      hint: "The music Elvis was king of. A stone, plus a roll."
+    },
+    theme: "Rock Stars",
+    hype: ["Rock on!", "Thank you very much!", "Hall of Fame!"],
+    oof: ["Off key.", "Broken string.", "Elvis has left the building."],
+    snippet: "On this day, <strong>Elvis Presley</strong> got his draft notice for the US Army, right at the peak of his fame. So today is all about rock stars.",
+    questions: [
+      { level: "Easy", q: "How many strings does a regular guitar have?", a: 6, type: "ratio", unit: "strings",
+        fact: "6, tuned E, A, D, G, B and E. 🎸" },
+      { level: "Easy-medium", q: "How many members were in the Beatles?", a: 4, type: "ratio", unit: "members",
+        fact: "4: John, Paul, George and Ringo. 🪲" },
+      { level: "Medium", q: "How many days of peace and music did Woodstock promise?", a: 3, type: "ratio", unit: "days",
+        fact: "3, though rain stretched the show into a fourth morning. Hundreds of thousands came. 🌧️" },
+      { level: "Medium-hard", q: "How old was Elvis when he got his draft notice?", a: 22, type: "ratio", unit: "years old",
+        fact: "22. He served two years, mostly in Germany, and came home a sergeant. 🪖" },
+      { level: "Hard", q: "How many movies did Elvis act in?", a: 31, type: "ratio", unit: "movies",
+        fact: "31, from Love Me Tender in 1956 to Change of Habit in 1969. 🎬" }
+    ]
   }
 };
