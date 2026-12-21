@@ -1875,5 +1875,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "How many movies did Elvis act in?", a: 31, type: "ratio", unit: "movies",
         fact: "31, from Love Me Tender in 1956 to Change of Habit in 1969. 🎬" }
     ]
+  },
+  "2026-12-21": {
+    rebus: {
+      tiles: [{ e: "🤔" }, { e: "🧢" }],
+      alt: "Rebus: a thinking face, plus a baseball cap",
+      answers: ["thinkingcap", "thinkingcaps"],
+      display: "Thinking Cap",
+      hint: "Put it on before a tough puzzle. A thinking face, plus a hat."
+    },
+    theme: "Puzzles",
+    hype: ["Genius!", "Puzzle master!", "Solved it!"],
+    oof: ["Stumped.", "Back to square one.", "Missing piece."],
+    snippet: "On this day, a New York newspaper called the <strong>New York World</strong> printed the very first crossword puzzle. So today is all about puzzles.",
+    questions: [
+      { level: "Easy", q: "How many guesses do you get in Wordle?", a: 6, type: "ratio", unit: "guesses",
+        fact: "6 tries to find the five-letter word. Green means right letter, right spot. 🟩" },
+      { level: "Easy-medium", q: "How many little squares are on one side of a Rubik's Cube?", a: 9, type: "ratio", unit: "squares",
+        fact: "9 on each of its 6 sides, in white, red, blue, orange, green and yellow. 🎲" },
+      { level: "Medium", q: "How many little squares are in a full sudoku grid?", a: 81, type: "ratio", unit: "squares",
+        fact: "81: nine rows of nine. Each row, column and box holds the numbers 1 to 9 once. 🔢" },
+      { level: "Medium-hard", q: "How many squares wide is a weekday New York Times crossword?", a: 15, type: "ratio", unit: "squares",
+        fact: "15 squares across. The big Sunday puzzle grows to 21. 📰" },
+      { level: "Hard", q: "In what year was the first crossword printed?", a: 1913, type: "year", unit: "year",
+        fact: "1913. Arthur Wynne called it a Word-Cross, and a typo later turned it into crossword. ✏️" }
+    ]
   }
 };
