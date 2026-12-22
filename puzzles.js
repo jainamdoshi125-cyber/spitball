@@ -1900,5 +1900,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was the first crossword printed?", a: 1913, type: "year", unit: "year",
         fact: "1913. Arthur Wynne called it a Word-Cross, and a typo later turned it into crossword. ✏️" }
     ]
+  },
+  "2026-12-22": {
+    rebus: {
+      tiles: [{ e: "🔙" }, { e: "🦴" }],
+      alt: "Rebus: a back arrow, plus a bone",
+      answers: ["backbone", "backbones"],
+      display: "Backbone",
+      hint: "Every dinosaur skeleton in a museum has one. Back, plus a bone."
+    },
+    theme: "Dinosaurs",
+    hype: ["Roar!", "Jurassic genius!", "Dino-mite!"],
+    oof: ["Extinct.", "Tiny arms.", "Fossilized."],
+    snippet: "On this day, a fishing boat in South Africa pulled up a <strong>coelacanth</strong>, a fish everyone thought had died out with the dinosaurs. So today is all about dinosaurs.",
+    questions: [
+      { level: "Easy", q: "How many horns did a Triceratops have?", a: 3, type: "ratio", unit: "horns",
+        fact: "3. Its name means three-horned face. 🦏" },
+      { level: "Easy-medium", q: "How many fingers did a T. rex have on each hand?", a: 2, type: "ratio", unit: "fingers",
+        fact: "2. Its arms were so short they could not even reach its mouth. 🦖" },
+      { level: "Medium", q: "How many Jurassic Park and Jurassic World movies are there?", a: 7, type: "ratio", unit: "movies",
+        fact: "7, from Jurassic Park in 1993 to Jurassic World Rebirth in 2025. 🎬" },
+      { level: "Medium-hard", q: "How many spikes were on a Stegosaurus tail?", a: 4, type: "ratio", unit: "spikes",
+        fact: "4. Fans call that spiky tail a thagomizer, a name that started as a Far Side cartoon joke. 🦕" },
+      { level: "Hard", q: "In what year was the coelacanth found alive?", a: 1938, type: "year", unit: "year",
+        fact: "1938. Scientists had only seen it as a fossil before, so it got the nickname living fossil. 🐟" }
+    ]
   }
 };
