@@ -1925,5 +1925,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was the coelacanth found alive?", a: 1938, type: "year", unit: "year",
         fact: "1938. Scientists had only seen it as a fossil before, so it got the nickname living fossil. 🐟" }
     ]
+  },
+  "2026-12-23": {
+    rebus: {
+      tiles: [{ e: "🍒" }, { e: "🌼" }],
+      alt: "Rebus: a cherry, plus a flower in bloom",
+      answers: ["cherryblossom", "cherryblossoms"],
+      display: "Cherry Blossom",
+      hint: "Japan's famous pink spring flowers. A cherry, plus a bloom."
+    },
+    theme: "Japan",
+    hype: ["Sugoi!", "Banzai!", "Bullet-train fast!"],
+    oof: ["Lost in Tokyo.", "Noodles too soggy.", "Wrong stop."],
+    snippet: "On this day, <strong>Tokyo Tower</strong> opened to the public, and for a while it was the tallest tower of its kind on Earth. So today is all about Japan.",
+    questions: [
+      { level: "Easy", q: "How many colors are on Japan's flag?", a: 2, type: "ratio", unit: "colors",
+        fact: "2: a red circle for the sun on a white background. 🇯🇵" },
+      { level: "Easy-medium", q: "How many minutes do you wait for a Cup Noodles to be ready?", a: 3, type: "ratio", unit: "minutes",
+        fact: "3. Momofuku Ando invented Cup Noodles in Japan in 1971. 🍜" },
+      { level: "Medium", q: "How many syllables are in a haiku?", a: 17, type: "ratio", unit: "syllables",
+        fact: "17, in three lines of 5, 7 and 5. 📝" },
+      { level: "Medium-hard", q: "How tall is Tokyo Tower, in meters?", a: 333, type: "ratio", unit: "meters",
+        fact: "333 meters, about 1,092 feet. It beat the Eiffel Tower by 13 meters when it was built. 🗼" },
+      { level: "Hard", q: "In what year did Tokyo Tower open?", a: 1958, type: "year", unit: "year",
+        fact: "1958, the same year Momofuku Ando sold the first instant ramen. 🍥" }
+    ]
   }
 };
