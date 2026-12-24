@@ -201,6 +201,52 @@ $$;
 revoke all on function public.my_stats(uuid, date) from public;
 grant execute on function public.my_stats(uuid, date) to anon, authenticated;
 
+-- Badges (Jai's picks, December 24, 2026). Returns this device's first plays from BEFORE today, one entry per day,
+-- with only what the badges need: finished (f), score (t), rebus solved on the first try (r1), shared (s), and
+-- whether it won the day (w: the top finished score once the day was over, ties included, Jai's devices left out).
+-- The game adds today's round itself and works the badges out from these entries. Only this device's own days
+-- leave the database, plus one yes or no per day for winning it.
+create or replace function public.my_badges(me uuid, today date)
+returns jsonb
+language sql
+stable
+security definer
+set search_path = ''
+as $$
+  with mine as (
+    select distinct on (r.puzzle_day) r.puzzle_day as d, r.finished, r.total,
+           coalesce(r.rebus_result = 'solved' and r.rebus_try = 1, false) as first_try,
+           (r.shared_text or r.shared_copy) as shared
+    from public.rounds r
+    where r.device_id = me
+      and r.puzzle_day < today
+      and not r.replay
+    order by r.puzzle_day, r.opened_at
+  ),
+  firsts as (
+    select distinct on (r.device_id, r.puzzle_day) r.puzzle_day as d, r.total
+    from public.rounds r
+    where r.puzzle_day in (select m.d from mine m where m.finished)
+      and r.finished
+      and r.total is not null
+      and not r.replay
+      and not exists (select 1 from public.ignored_devices i where i.device_id = r.device_id)
+    order by r.device_id, r.puzzle_day, r.opened_at
+  ),
+  best as (
+    select f.d, max(f.total) as top from firsts f group by f.d
+  )
+  select coalesce(jsonb_agg(jsonb_build_object(
+           'd', m.d, 'f', m.finished, 't', m.total, 'r1', m.first_try, 's', m.shared,
+           'w', coalesce(m.finished and m.total = b.top, false)
+                and not exists (select 1 from public.ignored_devices i where i.device_id = me))
+         order by m.d), '[]'::jsonb)
+  from mine m
+  left join best b on b.d = m.d;
+$$;
+revoke all on function public.my_badges(uuid, date) from public;
+grant execute on function public.my_badges(uuid, date) to anon, authenticated;
+
 -- Today's leaderboard (Jai's design, October 2026). Players who finish in the top 15 may add a name. The board shows
 -- named entries whose current rank is 15 or better, with their true rank among everyone who finished (ties share a
 -- rank). Names are public by design, at most 16 characters, and Jai can hide one from the admin page.

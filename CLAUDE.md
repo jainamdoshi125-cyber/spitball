@@ -153,6 +153,27 @@ The rebus screen opens with a small banner naming yesterday's #1 (Jai's idea, De
 - Nothing shows if nobody finished yesterday, if the #1 name was hidden, or if the database does not answer.
 - It only appears on the rebus screen. If the answer arrives while the player is already typing a guess, it waits, so the screen never shifts under the keyboard. When the keyboard opens, the existing keyboard handling scrolls the banner out of view and the pictures and answer box sit exactly where they did before.
 
+## Badges
+
+Jai's picks, December 24, 2026. Seven badges, each belonging to one browser on one device (like the player's stats):
+
+- 🏆 Daily Champ: #1 when the day ends. Shows as a count ("x3"), with bronze, silver and gold at 1, 5 and 10.
+- 👑 Defended the Crown: won two days in a row. Shows as a count.
+- 🌟 900 Club: scored 900 or more. Shows as a count.
+- 📅 On a Roll: finished days in a row, 3 / 7 / 30. The leaderboard page also shows the current streak.
+- 📣 Hype Squad: shared the result (text or copy) on 10 days.
+- 🔥 Mind Reader: rebus solved on the first try 5 days in a row.
+- 🧩 Picture Perfect: rebus solved on the first try 10 / 25 / 50 times.
+
+How it works:
+
+- The database function `my_badges` returns this device's first plays from before today, one entry per day, with only finished, score, rebus first try, shared, and whether it won the day. The game adds today's round itself and works the badges out, so they are right before today's round finishes saving. Past play since October counts.
+- "Won the day" means the top finished first-play score once the day is over, ties included, with Jai's devices left out. So Daily Champ and Defended the Crown arrive the day after. A winner whose name Jai hid still gets the badge (it is private to them).
+- Replays (`?reset`) never count. Jai's own devices never win a day.
+- Final screen: a green "🎉 New badge!" box lists anything new since this device last looked (`spitball.badges` in its storage), so the first time a regular sees it they get all their past badges at once. Count badges are new again each time the count goes up; the others at each new tier. Sharing for the 10th time unlocks Hype Squad on the spot.
+- Leaderboard page: "Your badges · 6 of 7" under the board, every badge as a tile with progress toward the next tier; locked ones are dimmed.
+- If `my_badges` is missing or does not answer, nothing about badges shows.
+
 ## Result screens and sharing
 
 - After each answer: a themed reaction line, a bar showing where the guess landed, "You said" and "Answer", a fun fact, and the points. Only a true 0 touches the end of the bar.
@@ -219,7 +240,7 @@ Do not make the rebus screen smaller to solve keyboard problems. Jai likes its c
    - how many different days each player has played so far (added at Jai's request, next to returning players)
    - the spread of total scores
 2. **Custom domain.** Done in October 2026: `spitball.uk`. Original brief: Jai will buy one. Attach it in Vercel, then add the address as its own line in the shared text so it becomes a tappable link.
-3. **Saved results and streaks.** One play per day, saved on the device, was built in October 2026 (see How a day works). Still to do: streaks, and accounts later if needed.
+3. **Saved results and streaks.** One play per day, saved on the device, was built in October 2026 (see How a day works). Streaks arrived with badges in December 2026 (On a Roll and the current streak on the leaderboard page). Still to do: accounts later if needed, so badges can follow a player across phones.
 4. **Smaller upgrades and mobile polish** as Jai reports them.
 
 ## Things to keep in mind
