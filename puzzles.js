@@ -1950,5 +1950,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did Tokyo Tower open?", a: 1958, type: "year", unit: "year",
         fact: "1958, the same year Momofuku Ando sold the first instant ramen. 🍥" }
     ]
+  },
+  "2026-12-24": {
+    rebus: {
+      tiles: [{ e: "☀️" }, { e: "🔥" }],
+      alt: "Rebus: the sun, plus a flame",
+      answers: ["sunburn", "sunburns", "sunburned", "sunburnt"],
+      display: "Sunburn",
+      hint: "What too much island sun gives you. The sun, plus a flame."
+    },
+    theme: "Islands",
+    hype: ["Paradise found!", "Island royalty!", "Treasure found!"],
+    oof: ["Stranded.", "Washed up.", "Lost at sea."],
+    snippet: "On this day, Captain <strong>James Cook</strong> spotted a tiny island in the Pacific. Since it was Christmas Eve, he named it Christmas Island. So today is all about islands.",
+    questions: [
+      { level: "Easy", q: "How many years was Tom Hanks stranded in the movie Cast Away?", a: 4, type: "ratio", unit: "years",
+        fact: "4 years, with only a volleyball named Wilson to talk to. 🏐" },
+      { level: "Easy-medium", q: "How many seasons did the TV show Lost run?", a: 6, type: "ratio", unit: "seasons",
+        fact: "6 seasons, from 2004 to 2010. Most of it was filmed in Hawaii. 🌴" },
+      { level: "Medium", q: "How old is Moana in the first Moana movie?", a: 16, type: "ratio", unit: "years old",
+        fact: "16. Her voice actor, Auliʻi Cravalho, turned 16 the day before the movie came out. 🌊" },
+      { level: "Medium-hard", q: "How many years was Robinson Crusoe stuck on his island?", a: 28, type: "ratio", unit: "years",
+        fact: "28 years. The real castaway who inspired the book spent about 4. 📖" },
+      { level: "Hard", q: "In what year did Captain Cook name Christmas Island?", a: 1777, type: "year", unit: "year",
+        fact: "1777. Today it is called Kiritimati, and it is one of the first places on Earth to ring in each new year. 🎆" }
+    ]
   }
 };
