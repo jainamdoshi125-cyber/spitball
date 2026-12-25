@@ -1975,5 +1975,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did Captain Cook name Christmas Island?", a: 1777, type: "year", unit: "year",
         fact: "1777. Today it is called Kiritimati, and it is one of the first places on Earth to ring in each new year. 🎆" }
     ]
+  },
+  "2026-12-25": {
+    rebus: {
+      tiles: [{ e: "🍬" }, { e: "🦯" }],
+      alt: "Rebus: a wrapped candy, plus a walking cane",
+      answers: ["candycane", "candycanes"],
+      display: "Candy Cane",
+      hint: "A striped peppermint hook for the tree. A sweet, plus a walking stick."
+    },
+    theme: "Christmas",
+    hype: ["Jingle all the way!", "Merry and bright!", "Best gift ever!"],
+    oof: ["Coal in your stocking.", "Naughty list.", "Re-gift."],
+    snippet: "Merry Christmas! On this day, <strong>Bing Crosby</strong> sang White Christmas on the radio for the very first time. It became one of the best-selling songs ever. So today is all about Christmas.",
+    questions: [
+      { level: "Easy", q: "How many days after Christmas is New Year's Day?", a: 7, type: "ratio", unit: "days",
+        fact: "7, from December 25 to January 1. One week to finish the leftovers. 🎆" },
+      { level: "Easy-medium", q: "In the song, how many times does Santa check his list?", a: 2, type: "ratio", unit: "times",
+        fact: "2. Santa Claus Is Comin' to Town says he checks it twice to find out who's naughty or nice. 📜" },
+      { level: "Medium", q: "How many Santa Clause movies did Tim Allen star in?", a: 3, type: "ratio", unit: "movies",
+        fact: "3, in 1994, 2002 and 2006, plus a TV show, The Santa Clauses, in 2022. 🎅" },
+      { level: "Medium-hard", q: "In what year did All I Want for Christmas Is You come out?", a: 1994, type: "year", unit: "year",
+        fact: "1994. It took Mariah Carey 25 years to hit number one with it, and it goes back up the charts every December. 🎤" },
+      { level: "Hard", q: "In what year did Bing Crosby first sing White Christmas on the radio?", a: 1941, type: "year", unit: "year",
+        fact: "1941, just weeks after Pearl Harbor. Guinness says his recording has sold about 50 million copies. ❄️" }
+    ]
   }
 };
