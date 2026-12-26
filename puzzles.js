@@ -2000,5 +2000,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did Bing Crosby first sing White Christmas on the radio?", a: 1941, type: "year", unit: "year",
         fact: "1941, just weeks after Pearl Harbor. Guinness says his recording has sold about 50 million copies. ❄️" }
     ]
+  },
+  "2026-12-26": {
+    rebus: {
+      tiles: [{ e: "🍳" }, { e: "🎂" }],
+      alt: "Rebus: a frying pan, plus a birthday cake",
+      answers: ["pancake", "pancakes"],
+      display: "Pancake",
+      hint: "Stack them up and pour on the syrup. A frying pan, plus a cake."
+    },
+    theme: "Breakfast",
+    hype: ["Rise and shine!", "Sunny side up!", "Full stack!"],
+    oof: ["Burnt toast.", "Cold coffee.", "Soggy cereal."],
+    snippet: "On this day, a Massachusetts man named <strong>James Nason</strong> got the first American patent for a coffee percolator. So today is all about breakfast.",
+    questions: [
+      { level: "Easy", q: "How many minutes does coffee usually steep in a French press?", a: 4, type: "ratio", unit: "minutes",
+        fact: "4 minutes. Any longer and it starts to taste bitter. ☕" },
+      { level: "Easy-medium", q: "How many cartoon elves are on a box of Rice Krispies?", a: 3, type: "ratio", unit: "elves",
+        fact: "3: Snap, Crackle and Pop. 🥣" },
+      { level: "Medium", q: "How many ounces is a Starbucks Grande?", a: 16, type: "ratio", unit: "ounces",
+        fact: "16 ounces. Grande means large, but it is the middle size, between a 12-ounce Tall and a 20-ounce Venti. 🥤" },
+      { level: "Medium-hard", q: "In what year did the first Starbucks open?", a: 1971, type: "year", unit: "year",
+        fact: "1971, in Seattle near Pike Place Market. For years it sold beans, not drinks. 🫘" },
+      { level: "Hard", q: "In what year was the coffee percolator patented?", a: 1865, type: "year", unit: "year",
+        fact: "1865, the same year the Civil War ended. Percolators ruled kitchens until drip machines took over in the 1970s. 🕰️" }
+    ]
   }
 };
