@@ -2025,5 +2025,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was the coffee percolator patented?", a: 1865, type: "year", unit: "year",
         fact: "1865, the same year the Civil War ended. Percolators ruled kitchens until drip machines took over in the 1970s. 🕰️" }
     ]
+  },
+  "2026-12-27": {
+    rebus: {
+      tiles: [{ e: "🐸" }, { e: "🤴" }],
+      alt: "Rebus: a frog, plus a prince",
+      answers: ["frogprince", "frogprinces"],
+      display: "Frog Prince",
+      hint: "One kiss turns him back into royalty. A frog, plus a prince."
+    },
+    theme: "Fairy Tales",
+    hype: ["Happily ever after!", "Bibbidi-bobbidi-boo!", "Fit like a glass slipper!"],
+    oof: ["Turned into a pumpkin.", "Lost in the woods.", "Wrong castle."],
+    snippet: "On this day, a new play about a boy who never grows up opened in London: <strong>Peter Pan</strong>. So today is all about fairy tales.",
+    questions: [
+      { level: "Easy", q: "How many glass slippers did Cinderella leave behind at the ball?", a: 1, type: "ratio", unit: "",
+        fact: "1. The prince searched the whole kingdom for the foot that fit it. 👠" },
+      { level: "Easy-medium", q: "How many stepsisters does Cinderella have?", a: 2, type: "ratio", unit: "stepsisters",
+        fact: "2. In Disney's movie they are Anastasia and Drizella. 🧹" },
+      { level: "Medium", q: "How many good fairies raise the princess in Disney's Sleeping Beauty?", a: 3, type: "ratio", unit: "fairies",
+        fact: "3: Flora, Fauna and Merryweather, dressed in red, green and blue. 🧚" },
+      { level: "Medium-hard", q: "How old does Rapunzel turn in the movie Tangled?", a: 18, type: "ratio", unit: "years old",
+        fact: "18. Every birthday, the kingdom lets floating lanterns into the sky for her. 🏮" },
+      { level: "Hard", q: "In what year did the Peter Pan play first open?", a: 1904, type: "year", unit: "year",
+        fact: "1904. The first Peter Pan was played by a 37-year-old woman, Nina Boucicault. 🧚‍♂️" }
+    ]
   }
 };
