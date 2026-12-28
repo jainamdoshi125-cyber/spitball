@@ -2050,5 +2050,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did the Peter Pan play first open?", a: 1904, type: "year", unit: "year",
         fact: "1904. The first Peter Pan was played by a 37-year-old woman, Nina Boucicault. 🧚‍♂️" }
     ]
+  },
+  "2026-12-28": {
+    rebus: {
+      tiles: [{ e: "🧈" }, { e: "👆" }],
+      alt: "Rebus: a stick of butter, plus a pointing finger",
+      answers: ["butterfinger", "butterfingers"],
+      display: "Butterfinger",
+      hint: "A crunchy peanut butter candy bar. Butter, plus a finger."
+    },
+    theme: "Candy",
+    hype: ["Sweet!", "Sugar rush!", "Taste the rainbow!"],
+    oof: ["Sticky situation.", "Toothache.", "Stale."],
+    snippet: "On this day, an Ohio dentist named <strong>William Semple</strong> got the first American patent for chewing gum. He hoped it would clean people's teeth. So today is all about candy.",
+    questions: [
+      { level: "Easy", q: "How many fingers are in a regular Kit Kat bar?", a: 4, type: "ratio", unit: "fingers",
+        fact: "4 fingers to snap off one at a time. The bar first came out in England in 1935. 🍫" },
+      { level: "Easy-medium", q: "How many colors of M&M's come in a regular bag?", a: 6, type: "ratio", unit: "colors",
+        fact: "6: red, orange, yellow, green, blue and brown. Blue won a fan vote in 1995. 🔵" },
+      { level: "Medium", q: "How many colors are in a bag of original Skittles?", a: 5, type: "ratio", unit: "colors",
+        fact: "5: red, orange, yellow, green and purple. Taste the rainbow, minus blue. 🌈" },
+      { level: "Medium-hard", q: "How many official jelly bean flavors does Jelly Belly make?", a: 50, type: "ratio", unit: "flavors",
+        fact: "50 official flavors, from Very Cherry to Buttered Popcorn. It started with just 8 in 1976. 🫘" },
+      { level: "Hard", q: "In what year did chewing gum get its first US patent?", a: 1869, type: "year", unit: "year",
+        fact: "1869. Semple's gum was made with rubber and was never sold in stores. 🦷" }
+    ]
   }
 };
