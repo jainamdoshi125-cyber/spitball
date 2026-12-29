@@ -2075,5 +2075,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did chewing gum get its first US patent?", a: 1869, type: "year", unit: "year",
         fact: "1869. Semple's gum was made with rubber and was never sold in stores. 🦷" }
     ]
+  },
+  "2026-12-29": {
+    rebus: {
+      tiles: [{ e: "🧺" }, { e: "⚽" }],
+      alt: "Rebus: a basket, plus a ball",
+      answers: ["basketball", "basketballs"],
+      display: "Basketball",
+      hint: "A sport first played with peach baskets. A basket, plus a ball."
+    },
+    theme: "Gym Class",
+    hype: ["Nothing but net!", "Slam dunk!", "Gold star, gym class hero!"],
+    oof: ["Airball.", "Picked last.", "Off the rim."],
+    snippet: "On this day, a sea captain named <strong>Thomas Sullivan</strong> opened the first YMCA in the United States, in Boston. The Y turns 175 today, and its gyms gave us some famous games. So today is all about gym class.",
+    questions: [
+      { level: "Easy", q: "How tall is a basketball hoop, in feet?", a: 10, type: "ratio", unit: "feet",
+        fact: "10 feet. The first peach baskets were nailed to a balcony rail that just happened to be that high. 🏀" },
+      { level: "Easy-medium", q: "How many players does a volleyball team have on the court?", a: 6, type: "ratio", unit: "players",
+        fact: "6. Volleyball was invented at a YMCA too, as a gentler game than basketball. 🏐" },
+      { level: "Medium", q: "How many minutes long is an NBA game?", a: 48, type: "ratio", unit: "minutes",
+        fact: "48 minutes: four quarters of 12. College men play two halves of 20. ⏱️" },
+      { level: "Medium-hard", q: "How many players were on each team in the very first basketball game?", a: 9, type: "ratio", unit: "players",
+        fact: "9 a side, using a soccer ball. The final score was 1 to 0. ⚽" },
+      { level: "Hard", q: "In what year was basketball invented?", a: 1891, type: "year", unit: "year",
+        fact: "1891, at a YMCA school in Springfield, Massachusetts, to keep students busy all winter. 🍑" }
+    ]
   }
 };
