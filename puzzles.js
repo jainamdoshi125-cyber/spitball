@@ -2100,5 +2100,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was basketball invented?", a: 1891, type: "year", unit: "year",
         fact: "1891, at a YMCA school in Springfield, Massachusetts, to keep students busy all winter. 🍑" }
     ]
+  },
+  "2026-12-30": {
+    rebus: {
+      tiles: [{ e: "🎉" }, { e: "🎩" }],
+      alt: "Rebus: a party popper, plus a hat",
+      answers: ["partyhat", "partyhats"],
+      display: "Party Hat",
+      hint: "What you wear at a birthday party. A party, plus a hat."
+    },
+    theme: "Birthdays",
+    hype: ["Make a wish!", "Cake for you!", "Party time!"],
+    oof: ["Candles out.", "Party pooper.", "No cake for you."],
+    snippet: "On this day, two sports legends were born: golfer <strong>Tiger Woods</strong> and basketball star <strong>LeBron James</strong>. They share a birthday, so today is all about birthdays.",
+    questions: [
+      { level: "Easy", q: "How many days are in a leap year?", a: 366, type: "ratio", unit: "days",
+        fact: "366. Babies born on February 29 only get a real birthday every 4 years. 🐸" },
+      { level: "Easy-medium", q: "How old do you have to be to vote in the US?", a: 18, type: "ratio", unit: "years old",
+        fact: "18, since 1971. Before that it was 21 in most of the country. 🗳️" },
+      { level: "Medium", q: "How old does a girl turn at her quinceañera?", a: 15, type: "ratio", unit: "years old",
+        fact: "15. Quince is Spanish for fifteen, and the party can be as big as a wedding. 👑" },
+      { level: "Medium-hard", q: "How old is LeBron James turning today?", a: 42, type: "ratio", unit: "years old",
+        fact: "42. Tiger Woods turns 51 today, so he was celebrating his 9th birthday the day LeBron was born. 🏀" },
+      { level: "Hard", q: "How many people need to be in a room for a 50-50 chance two share a birthday?", a: 23, type: "ratio", unit: "people",
+        fact: "Just 23. Most people guess way higher, like 183. 🎂" }
+    ]
   }
 };
