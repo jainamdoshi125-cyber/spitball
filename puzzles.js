@@ -2125,5 +2125,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "How many people need to be in a room for a 50-50 chance two share a birthday?", a: 23, type: "ratio", unit: "people",
         fact: "Just 23. Most people guess way higher, like 183. 🎂" }
     ]
+  },
+  "2026-12-31": {
+    rebus: {
+      tiles: [{ e: "⚾" }, { e: "💧" }],
+      alt: "Rebus: a ball, plus a drop of water",
+      answers: ["balldrop", "balldrops"],
+      display: "Ball Drop",
+      hint: "What happens in Times Square at midnight. A ball, plus a drop."
+    },
+    theme: "New Year's Eve",
+    hype: ["Happy New Year!", "Pop the bubbly!", "Ring it in!"],
+    oof: ["Asleep before midnight.", "Resolution broken.", "Missed the countdown."],
+    snippet: "On this day, a glowing ball was lowered from a tower in New York's <strong>Times Square</strong> for the very first time. Tonight it drops again, so today is all about New Year's Eve.",
+    questions: [
+      { level: "Easy", q: "How many days are in January?", a: 31, type: "ratio", unit: "days",
+        fact: "31. January is named after Janus, the Roman god of doors and new beginnings. 🚪" },
+      { level: "Easy-medium", q: "How many weeks are in a year?", a: 52, type: "ratio", unit: "weeks",
+        fact: "52, plus one extra day (two in a leap year). 📅" },
+      { level: "Medium", q: "How many grapes do people in Spain eat at midnight on New Year's?", a: 12, type: "ratio", unit: "grapes",
+        fact: "12, one for each chime of the clock, for luck in each month ahead. 🍇" },
+      { level: "Medium-hard", q: "How many minutes are in a year?", a: 525600, type: "ratio", unit: "minutes",
+        fact: "525,600, just like the song in Rent says. 🎶" },
+      { level: "Hard", q: "In what year was the first Times Square ball drop?", a: 1907, type: "year", unit: "year",
+        fact: "1907. The first ball was made of iron and wood. Today's ball weighs more than 12,000 pounds. 💡" }
+    ]
   }
 };
