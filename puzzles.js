@@ -2150,5 +2150,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year was the first Times Square ball drop?", a: 1907, type: "year", unit: "year",
         fact: "1907. The first ball was made of iron and wood. Today's ball weighs more than 12,000 pounds. 💡" }
     ]
+  },
+  "2027-01-01": {
+    rebus: {
+      tiles: [{ e: "🌧️" }, { e: "🌲" }],
+      alt: "Rebus: a rain cloud, plus a tree",
+      answers: ["rainforest", "rainforests"],
+      display: "Rainforest",
+      hint: "A jungle where it rains a lot. Rain, plus a forest."
+    },
+    theme: "Australia",
+    hype: ["G'day, genius!", "Fair dinkum!", "Beauty, mate!"],
+    oof: ["Crikey!", "Strewth.", "Lost in the outback."],
+    snippet: "On this day, a group of British colonies joined together to become one brand-new country: <strong>Australia</strong>. So today is all about the land down under.",
+    questions: [
+      { level: "Easy", q: "How many babies does a kangaroo usually have at a time?", a: 1, type: "ratio", unit: "",
+        fact: "Just 1. A newborn joey is about the size of a jelly bean. 🦘" },
+      { level: "Easy-medium", q: "How many states does Australia have?", a: 6, type: "ratio", unit: "states",
+        fact: "6: New South Wales, Victoria, Queensland, South Australia, Western Australia and Tasmania. 🗺️" },
+      { level: "Medium", q: "How many Crocodile Dundee movies are there?", a: 3, type: "ratio", unit: "movies",
+        fact: "3, from 1986 to 2001, all starring Paul Hogan. 🐊" },
+      { level: "Medium-hard", q: "How many times has Australia hosted the Summer Olympics?", a: 2, type: "ratio", unit: "times",
+        fact: "2: Melbourne in 1956 and Sydney in 2000. Brisbane makes it 3 in 2032. 🏅" },
+      { level: "Hard", q: "In what year did the Sydney Opera House open?", a: 1973, type: "year", unit: "year",
+        fact: "1973. Queen Elizabeth II opened it, and a million people turned out to watch. 🎭" }
+    ]
   }
 };
