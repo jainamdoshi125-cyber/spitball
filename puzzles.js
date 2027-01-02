@@ -2175,5 +2175,30 @@ window.SPITBALL_PUZZLES = {
       { level: "Hard", q: "In what year did the Sydney Opera House open?", a: 1973, type: "year", unit: "year",
         fact: "1973. Queen Elizabeth II opened it, and a million people turned out to watch. 🎭" }
     ]
+  },
+  "2027-01-02": {
+    rebus: {
+      tiles: [{ e: "⭐" }, { e: "⚔️" }],
+      alt: "Rebus: a star, plus two crossed swords",
+      answers: ["starwars"],
+      display: "Star Wars",
+      hint: "Home of R2-D2 and C-3PO. A star, plus swords at war."
+    },
+    theme: "Robots",
+    hype: ["Beep boop, brilliant!", "Fully charged!", "Calculated!"],
+    oof: ["Does not compute.", "Battery low.", "Error 404."],
+    snippet: "Today is Science Fiction Day, held on the birthday of writer <strong>Isaac Asimov</strong>. He is credited with coining the word \"robotics\", so today is all about robots.",
+    questions: [
+      { level: "Easy", q: "How many laws of robotics did Isaac Asimov write?", a: 3, type: "ratio", unit: "laws",
+        fact: "3. The first one: a robot may not hurt a human being. 🤖" },
+      { level: "Easy-medium", q: "How many kids do George and Jane Jetson have?", a: 2, type: "ratio", unit: "kids",
+        fact: "2: Judy and Elroy. Rosie the robot maid does most of the chores. 🧹" },
+      { level: "Medium", q: "How many Terminator movies are there?", a: 6, type: "ratio", unit: "movies",
+        fact: "6, from The Terminator in 1984 to Dark Fate in 2019. He said he'd be back. 🕶️" },
+      { level: "Medium-hard", q: "How many rovers has NASA landed on Mars?", a: 5, type: "ratio", unit: "rovers",
+        fact: "5: Sojourner, Spirit, Opportunity, Curiosity and Perseverance. 🔴" },
+      { level: "Hard", q: "How many years was WALL-E left alone cleaning up Earth?", a: 700, type: "ratio", unit: "years",
+        fact: "700 years, with just a cockroach for a friend. 🪳" }
+    ]
   }
 };
